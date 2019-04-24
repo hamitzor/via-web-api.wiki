@@ -4,7 +4,6 @@ Welcome to the via-web-api wiki!
 
 This wiki is maintained by all submodule owners
 
-***
 ## Submodules
 
 * Object Detection Module
@@ -20,7 +19,6 @@ Our aim is to create a tool that is both user friendly and highly functional in 
 
 The integration heavily relies on nurturing technologies such as Node.JS, React on the frontend and backend of this web api.
 
-***
 ## Endpoints
 | Endpoint URLs      	| Request Types 	| Schema       	|
 |--------------------	|---------------	|--------------	|
